@@ -1,0 +1,327 @@
+{
+    "clientes": [
+        {
+            "id": "clt_01",
+            "nombre": "Sofia Mendoza",
+            "token_sesion": "SME721",
+            "productos": {
+                "cuentas": [
+                    {"numero_cuenta": "1234567890", "tipo": "ahorros", "saldo": 2500.50}
+                ],
+                "tarjetas": [
+                    {
+                        "numero_tarjeta": "xxxx-xxxx-xxxx-1234",
+                        "tipo": "credito",
+                        "estado": "activa",
+                        "limite": 5000,
+                        "movimientos": ["Compra en linea", "Restaurante"]
+                    }
+                ],
+                "polizas": [
+                    {
+                        "numero_poliza": "PZ-001A",
+                        "tipo": "seguro de vida",
+                        "estado": "vigente"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "clt_02",
+            "nombre": "Javier Torres",
+            "token_sesion": "JTO335",
+            "productos": {
+                "cuentas": [
+                    {
+                        "numero_cuenta": "1029384756",
+                        "tipo": "corriente",
+                        "saldo": 890.75
+                    }
+                ],
+                "tarjetas": [],
+                "polizas": []
+            }
+        },
+        {
+            "id": "clt_03",
+            "nombre": "Ana Ramirez",
+            "token_sesion": "ARA109",
+            "productos": {
+                "cuentas": [
+                    {"numero_cuenta": "2345678901", "tipo": "ahorros", "saldo": 150.20}
+                ],
+                "tarjetas": [
+                    {
+                        "numero_tarjeta": "xxxx-xxxx-xxxx-5678",
+                        "tipo": "debito",
+                        "estado": "activa"
+                    }
+                ],
+                "polizas": []
+            }
+        },
+        {
+            "id": "clt_04",
+            "nombre": "Carlos Valdes",
+            "token_sesion": "CVA448",
+            "productos": {
+                "cuentas": [],
+                "tarjetas": [
+                    {
+                        "numero_tarjeta": "xxxx-xxxx-xxxx-9012",
+                        "tipo": "credito",
+                        "estado": "activa",
+                        "limite": 1500,
+                        "movimientos": ["Pago de servicio", "Combustible"]
+                    }
+                ],
+                "polizas": [
+                    {
+                        "numero_poliza": "PZ-002B",
+                        "tipo": "seguro de auto",
+                        "estado": "vigente"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "clt_05",
+            "nombre": "Maria Lopez",
+            "token_sesion": "MLO677",
+            "productos": {
+                "cuentas": [
+                    {"numero_cuenta": "3456789012", "tipo": "ahorros", "saldo": 600.00}
+                ],
+                "tarjetas": [
+                    {
+                        "numero_tarjeta": "xxxx-xxxx-xxxx-3456",
+                        "tipo": "credito",
+                        "estado": "activa",
+                        "limite": 3500,
+                        "movimientos": ["Viaje", "Supermercado"]
+                    }
+                ],
+                "polizas": [
+                    {
+                        "numero_poliza": "PZ-003C",
+                        "tipo": "seguro de hogar",
+                        "estado": "vigente"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "clt_06",
+            "nombre": "Pedro Garcia",
+            "token_sesion": "PGA990",
+            "productos": {
+                "cuentas": [],
+                "tarjetas": [],
+                "polizas": [
+                    {
+                        "numero_poliza": "PZ-004D",
+                        "tipo": "seguro de vida",
+                        "estado": "vigente"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "clt_07",
+            "nombre": "Laura Rodriguez",
+            "token_sesion": "LRO212",
+            "productos": {
+                "cuentas": [
+                    {
+                        "numero_cuenta": "4567890123",
+                        "tipo": "corriente",
+                        "saldo": 3400.00
+                    }
+                ],
+                "tarjetas": [
+                    {
+                        "numero_tarjeta": "xxxx-xxxx-xxxx-7890",
+                        "tipo": "credito",
+                        "estado": "activa",
+                        "limite": 7500,
+                        "movimientos": ["Cena", "Pago mensual"]
+                    },
+                    {
+                        "numero_tarjeta": "xxxx-xxxx-xxxx-1234",
+                        "tipo": "debito",
+                        "estado": "activa"
+                    }
+                ],
+                "polizas": []
+            }
+        },
+        {
+            "id": "clt_08",
+            "nombre": "Roberto Sanchez",
+            "token_sesion": "RSA777",
+            "productos": {
+                "cuentas": [],
+                "tarjetas": [
+                    {
+                        "numero_tarjeta": "xxxx-xxxx-xxxx-5432",
+                        "tipo": "debito",
+                        "estado": "inactiva"
+                    }
+                ],
+                "polizas": []
+            }
+        },
+        {
+            "id": "clt_09",
+            "nombre": "Marta Diaz",
+            "token_sesion": "MDA889",
+            "productos": {
+                "cuentas": [
+                    {
+                        "numero_cuenta": "5678901234",
+                        "tipo": "ahorros",
+                        "saldo": 10000.00
+                    }
+                ],
+                "tarjetas": [
+                    {
+                        "numero_tarjeta": "xxxx-xxxx-xxxx-9876",
+                        "tipo": "credito",
+                        "estado": "activa",
+                        "limite": 10000,
+                        "movimientos": ["Inversion", "Compra grande"]
+                    }
+                ],
+                "polizas": [
+                    {
+                        "numero_poliza": "PZ-005E",
+                        "tipo": "seguro medico",
+                        "estado": "vigente"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "clt_10",
+            "nombre": "Daniel Castro",
+            "token_sesion": "DCA334",
+            "productos": {
+                "cuentas": [
+                    {"numero_cuenta": "6789012345", "tipo": "ahorros", "saldo": 300.00}
+                ],
+                "tarjetas": [],
+                "polizas": []
+            }
+        },
+        {
+            "id": "clt_11",
+            "nombre": "Carolina Flores",
+            "token_sesion": "CFL221",
+            "productos": {
+                "cuentas": [
+                    {
+                        "numero_cuenta": "7890123456",
+                        "tipo": "corriente",
+                        "saldo": 5000.00
+                    }
+                ],
+                "tarjetas": [
+                    {
+                        "numero_tarjeta": "xxxx-xxxx-xxxx-4321",
+                        "tipo": "credito",
+                        "estado": "activa",
+                        "limite": 4000,
+                        "movimientos": ["Transferencia", "Pago"]
+                    }
+                ],
+                "polizas": [
+                    {
+                        "numero_poliza": "PZ-006F",
+                        "tipo": "seguro de auto",
+                        "estado": "expirado"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "clt_12",
+            "nombre": "Federico Gomez",
+            "token_sesion": "FGO888",
+            "productos": {
+                "cuentas": [
+                    {"numero_cuenta": "8901234567", "tipo": "ahorros", "saldo": 900.00}
+                ],
+                "tarjetas": [
+                    {
+                        "numero_tarjeta": "xxxx-xxxx-xxxx-6789",
+                        "tipo": "debito",
+                        "estado": "activa"
+                    }
+                ],
+                "polizas": [
+                    {
+                        "numero_poliza": "PZ-007G",
+                        "tipo": "seguro de hogar",
+                        "estado": "vigente"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "clt_13",
+            "nombre": "Patricia Lopez",
+            "token_sesion": "PLO765",
+            "productos": {
+                "cuentas": [
+                    {"numero_cuenta": "9012345678", "tipo": "ahorros", "saldo": 1200.00}
+                ],
+                "tarjetas": [
+                    {
+                        "numero_tarjeta": "xxxx-xxxx-xxxx-1122",
+                        "tipo": "credito",
+                        "estado": "activa",
+                        "limite": 2000,
+                        "movimientos": ["Supermercado"]
+                    }
+                ],
+                "polizas": []
+            }
+        },
+        {
+            "id": "clt_14",
+            "nombre": "Emilio Vazquez",
+            "token_sesion": "EVA113",
+            "productos": {
+                "cuentas": [],
+                "tarjetas": [
+                    {
+                        "numero_tarjeta": "xxxx-xxxx-xxxx-3344",
+                        "tipo": "credito",
+                        "estado": "activa",
+                        "limite": 3000,
+                        "movimientos": ["Cena"]
+                    }
+                ],
+                "polizas": [
+                    {
+                        "numero_poliza": "PZ-008H",
+                        "tipo": "seguro de vida",
+                        "estado": "vigente"
+                    }
+                ]
+            }
+        },
+        {
+            "id": "clt_15",
+            "nombre": "Gabriela Ruiz",
+            "token_sesion": "GRU444",
+            "productos": {
+                "cuentas": [
+                    {"numero_cuenta": "0123456789", "tipo": "ahorros", "saldo": 50.00}
+                ],
+                "tarjetas": [],
+                "polizas": []
+            }
+        }
+    ]
+}
